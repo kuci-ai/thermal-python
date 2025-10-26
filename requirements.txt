@@ -1,0 +1,12 @@
+# Requirements for Thermal Pipeline Results Viewer
+# Core dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.5.0
+Pillow>=8.0.0
+
+# Optional dependencies for thermal pipeline
+scipy>=1.7.0  # Optional but recommended for better image processing
+
+
+

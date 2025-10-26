@@ -1,0 +1,9 @@
+# Requirements for Smart Thermal Viewer
+# Core dependencies for the viewer
+pandas>=1.3.0
+Pillow>=8.0.0
+
+# Dependencies for thermal pipeline (if not already installed)
+numpy>=1.21.0
+matplotlib>=3.5.0
+scipy>=1.7.0
